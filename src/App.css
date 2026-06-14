@@ -1,0 +1,32 @@
+.container{
+    width:80%;
+    height:500px;
+    position: fixed;
+    border: 2px solid red;
+    box-shadow: 2px 2px 2px 2px rgb(223, 247, 12);
+}
+.button{
+background-color:darkblue;
+width: 90%;
+height: 50px;
+border: 2px solid black;
+border-radius: 20px;
+box-shadow: 2px 2px 2px 2px red;
+margin-top:450px;
+margin-left: 50px;
+}
+
+.button:hover{
+    background-color: floralwhite;
+    transition: 2s;
+}
+h1{
+text-shadow: 3px 2px 3px red;
+}
+button{
+padding:10px;
+margin:10px;
+border:2px solid black;
+border-radius: 15px;
+
+}
